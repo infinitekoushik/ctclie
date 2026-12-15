@@ -1,0 +1,114 @@
+{
+ "/": {
+  "date": "2026-12-11",
+  "hash": "6eeabf6ac88b54392bb7cff5f1bcba1fea4598d799f40cbecad30cde1cbb3312"
+ },
+ "/about": {
+  "date": "2026-12-11",
+  "hash": "8c40a778e9cd3dd3ade0831d445ec17e3757f607ddd1e81e792539c3bae4f245"
+ },
+ "/blog/": {
+  "date": "2026-12-11",
+  "hash": "2925ee6f2fba45679adf134cd2a33093502e4a3f7be58a5f481bd7ff76febe8e"
+ },
+ "/blog/10-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "1991694dc3ec5c28f51604db4b36de5b486ece94986e818f3838b60f2a70d41d"
+ },
+ "/blog/12-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "ea01f732bc61add3563274fbfb576e10da1a66026f2bf886869903441d38fad4"
+ },
+ "/blog/15-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "2ee16558c6d3a2183fd047d39501423c69d7359e935d9c89c407666f8227b791"
+ },
+ "/blog/18-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "15dc93ede5dc8dcd99b777f41e243479d078a81f202493021f48180a55965c15"
+ },
+ "/blog/20-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "18503a55a981cbe90bb7166ffb69416eedb5f7f8d3791bc758a734ab5943ae09"
+ },
+ "/blog/25-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "7b3820f1a9f4a3d5d61333f0f2bc60bfdfbc26fb9e4dbecb8925f934d5f0cb1b"
+ },
+ "/blog/30-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "022e764aa0fe370114ed0f4ea70aca1bc5074c2d4f884d544302ded7c1b21cd3"
+ },
+ "/blog/40-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "644b489af660a395ce994a4ff70acdbc7790f50bf502fbc6cbabf6a2a98f33a8"
+ },
+ "/blog/5-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "e3906d2e077f4ffe45c350b0d47c66ee372b298a14f8021d1c82b882cf488f73"
+ },
+ "/blog/50-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "d2c37a26573382cc9edf284dc657635c3c5f2a3a4d58b69613baefad1dffdcf2"
+ },
+ "/blog/7-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "72a2970ec3743f8fecb5f997b01eaf864b28ae449b34dfa011814055383eb9da"
+ },
+ "/blog/8-lpa-in-hand-salary": {
+  "date": "2026-12-11",
+  "hash": "391dc7e04193a7dfe62416b0ba7810b4280943b62e2ddfe5fb1082eb2d20a20e"
+ },
+ "/calculators": {
+  "date": "2026-12-11",
+  "hash": "9d3eb3e12cae0f83b037634a17ebff266112b2ed3745518f2bb82e420b90986a"
+ },
+ "/canada-salary-after-tax": {
+  "date": "2026-12-11",
+  "hash": "572dab13a1c124e80aa20bce2feab69e2d01c7f17610208840b11e7b9b76cc9e"
+ },
+ "/contact": {
+  "date": "2026-12-11",
+  "hash": "0a82d9723e045c3bc8341ec123dd2c8338a37b796f0ca7a1871c6ee3868291da"
+ },
+ "/hra-calculator": {
+  "date": "2026-12-11",
+  "hash": "8fa9be023e7d759b09d2675887f90c425224a30c33dcdca81e801bd80ce0dcd5"
+ },
+ "/india-gratuity-calculator": {
+  "date": "2026-12-11",
+  "hash": "5c012c714ee8e0d977159dd4776feb6f376941db3a224e2fbd36a56159de335f"
+ },
+ "/india-vs-usa-salary-comparison": {
+  "date": "2026-12-11",
+  "hash": "32f3855621587f68f058f28035add324b7be6de09b8e4b47d2092929214d40fc"
+ },
+ "/methodology": {
+  "date": "2026-12-11",
+  "hash": "74ddb3d7ca915d5d009eda31914ba7169c93c4017893f4a19260f7fbdde5be43"
+ },
+ "/old-vs-new-tax-regime-calculator": {
+  "date": "2026-12-11",
+  "hash": "f04a4ab995c51a1a2783a7a81854eeb354018ee0875c35fc9f8e2ec917fa2e9c"
+ },
+ "/privacy": {
+  "date": "2026-12-11",
+  "hash": "693159b19243f08b8a96b3a51d295fd9305c962ab59876e4abb623d3a7a152b1"
+ },
+ "/support": {
+  "date": "2026-12-06",
+  "hash": "3ee87ce2d633c3b0b601229bfe57ad107f5d070ba0e1447fba53fe80042df61a"
+ },
+ "/uae-gratuity-calculator": {
+  "date": "2026-12-11",
+  "hash": "5b5def0dab1941f30179a0f625ba83af189896db21f8d710311d3f01d12c004f"
+ },
+ "/uae-salary-after-tax": {
+  "date": "2026-12-11",
+  "hash": "978e2a178b1d52328a321fbb215915a185d86818f39e39438095ad9526c1b265"
+ },
+ "/us-take-home-pay-by-state": {
+  "date": "2026-12-11",
+  "hash": "e61728fc9a84b7191f78bc32bb424253a6025ea0b0158adb59626183ca03a14f"
+ }
+}
