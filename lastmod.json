@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-11",
-  "hash": "6eeabf6ac88b54392bb7cff5f1bcba1fea4598d799f40cbecad30cde1cbb3312"
+  "date": "2026-12-18",
+  "hash": "2913daba668024c655c5bb1317b1bff3775ff17b1fdfdd28c665240fd18e96a7"
  },
  "/about": {
   "date": "2026-12-11",
@@ -60,8 +60,8 @@
   "hash": "391dc7e04193a7dfe62416b0ba7810b4280943b62e2ddfe5fb1082eb2d20a20e"
  },
  "/calculators": {
-  "date": "2026-12-11",
-  "hash": "9d3eb3e12cae0f83b037634a17ebff266112b2ed3745518f2bb82e420b90986a"
+  "date": "2026-12-18",
+  "hash": "312b99fa8908a1561e4e7d0139015d1ff34f691ece1de5249071d0ba9a0d5bbe"
  },
  "/canada-salary-after-tax": {
   "date": "2026-12-11",
@@ -84,20 +84,24 @@
   "hash": "32f3855621587f68f058f28035add324b7be6de09b8e4b47d2092929214d40fc"
  },
  "/methodology": {
-  "date": "2026-12-11",
-  "hash": "74ddb3d7ca915d5d009eda31914ba7169c93c4017893f4a19260f7fbdde5be43"
+  "date": "2026-12-18",
+  "hash": "1b12d88762378ff5c8f6b34f2b4bbaf49bc4704fcadb267372ad64253a39e5c5"
  },
  "/old-vs-new-tax-regime-calculator": {
   "date": "2026-12-11",
   "hash": "f04a4ab995c51a1a2783a7a81854eeb354018ee0875c35fc9f8e2ec917fa2e9c"
+ },
+ "/pf-calculator": {
+  "date": "2026-12-18",
+  "hash": "39ffc0972a9d89737ed98cac991e8ad8b3fd39f849df7553c2c588ebdd7a040d"
  },
  "/privacy": {
   "date": "2026-12-11",
   "hash": "693159b19243f08b8a96b3a51d295fd9305c962ab59876e4abb623d3a7a152b1"
  },
  "/support": {
-  "date": "2026-12-06",
-  "hash": "3ee87ce2d633c3b0b601229bfe57ad107f5d070ba0e1447fba53fe80042df61a"
+  "date": "2026-12-11",
+  "hash": "7d9ca593374d2fa4e2fdc6262fada5347808faa88023a6cc242e56c7c942d300"
  },
  "/uae-gratuity-calculator": {
   "date": "2026-12-11",
